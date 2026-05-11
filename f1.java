@@ -6,8 +6,8 @@ public class Main {
         System.out.println("Hello, Java!");
 
         // Demonstration of basic arithmetic
-        int number1 = 10;
-        int number2 = 5;
+        int number1 = 1000;
+        int number2 = 5000;
         int sum = number1 + number2;
 
         System.out.println("The sum of " + number1 + " and " + number2 + " is: " + sum);
